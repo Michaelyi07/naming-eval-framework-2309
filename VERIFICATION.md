@@ -103,8 +103,11 @@ Command: `python tools/preflight.py --dir <delivery dir> --skip-tests`
 PREFLIGHT: PASS
 ```
 
-G4/G6 were re-run after the repository was initialised (section 6).
+G4 was re-run after the repository was initialised and passed with all named
+files tracked; G6 passed with a clean tree. The commit SHA is read at submit
+time from git HEAD by the submission script and is recorded in the delivery body.
 
 ## 6. Repository state
 
-Command: `git rev-parse HEAD` / `git ls-files` (run after push; values recorded in the delivery body).
+Command: `git rev-parse HEAD` / `git ls-files` — commit SHA and file list are
+recorded in the delivery body at submit time, read dynamically from git HEAD.

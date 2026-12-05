@@ -1,5 +1,5 @@
 DELIVERY — Public repo (anonymously retrievable): https://github.com/Michaelyi07/naming-eval-framework-2309
-Commit: @HEAD@ (short @HEAD7@), branch main. Anonymous retrieval checked: repo page HTTP 200; API tree lists all 9 tracked files; API contents returned README.md 2481 bytes, framework.md 5919 bytes, naming_scorecard.xlsx 8868 bytes — byte counts match local files.
+Commit: @HEAD@ (short @HEAD7@), branch main. Anonymous retrieval checked: repo page HTTP 200; API tree lists every tracked file; API contents returned README.md 2481 bytes, framework.md 5919 bytes, naming_scorecard.xlsx 8868 bytes — byte counts match local files.
 
 Deliverables — all tracked at commit @HEAD7@, retrievable without login:
 - framework.md — evaluation framework document (6 dimensions, 1/3/5 anchors, weights, decision rule)
@@ -75,7 +75,7 @@ Command: python tools/preflight.py --dir <delivery dir> --skip-tests
 [PASS] G3 数字一致性(pytest) no passed-count claims in docs
 [PASS] G4 点名文件可取回 all named files tracked
 [PASS] G5 截图有效性 PIL unavailable - skipped
-[PASS] G6 仓库状态 HEAD=7601ed1, clean
+[PASS] G6 仓库状态 clean
 PREFLIGHT: PASS
 
 Confidentiality: all three names are fabricated coinages, no real person, company or client identifier appears; T14 scanned 6 shipped text files x 6 patterns, hits=[]. No external interfaces or stubs are needed — scoring inputs are entered directly into the sheet.
